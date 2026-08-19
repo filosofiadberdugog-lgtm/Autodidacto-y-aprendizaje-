@@ -1,0 +1,64 @@
+#EJERCICIO # 3
+#transformacion de mensaje
+#SWAPCASE()
+print("==============================")
+print("||TRANSFORMACION DE MENSAJES||")
+print("==============================")
+print("solicitud mensaje") 
+msg_original = input("Ingrese el mensaje origianl: ")
+print("mensaje original: "+msg_original)
+mensaje_transformado = msg_original.swapcase() 
+print("Mensaje con swapcase():"+ mensaje_transformado) 
+print("Mensaje transformado:"+mensaje_transformado)  
+
+#EJERCICIO 4 
+print("Correccion de nombres") 
+nombre =input("ingrese su nombre: ")
+ciudad = input("ingrese su ciudad:") 
+nombre_cap= nombre.capitalize() 
+ciudad_cap= ciudad.capitalize() 
+
+print("CORRECCIONES: ")
+print("nombre: "+nombre_cap) 
+print("ciudad_cap:"+ciudad_cap) 
+
+#EJERCICIO 5 
+print("=CONTEO DE CARACTERES=") 
+contraseña = input("ingrese su contraseña:  ") 
+print("validacion de contraseña") 
+print("contraseña"+contraseña) 
+cantidad_de_caracteres = len(contraseña) 
+print("cantidad de caracteres:", cantidad_de_caracteres) 
+if cantidad_de_caracteres >= 8:  
+    print("la contraseña tiene una longitud adecuada") 
+else : 
+    print("por idiotas como tu los aliens no nos visitan") 
+
+#EJERCICIO 6 
+print("==BUSCANDO UNA LETRA==") 
+palabra= input("ingrese una palabra: ") 
+letra= input ("ingrese la letra que desea buscar: ")
+posicion= palabra.find(letra) 
+
+print("==encontrada==") 
+if posicion != -1: 
+    print("la letra fue encontrada:")
+    print("posicion",posicion) 
+else: 
+  print("la letra: ", letra, ", es como tu vida amorosa no existe") 
+
+#EJERCICIO 7 
+print("analizador de palabras") 
+palabra= input("ingrese una palabra: ") 
+letra= input("ingrese la letra que desea contar: ")  
+cantidad=palabra.count(letra) 
+print("==analisis==") 
+print("palabra", palabra) 
+print("letra que busca: ", letra) 
+print("cantidad de veces que aparece", cantidad) 
+if cantidad==0 
+ print("La letra no aparece.")
+elif cantidad == 1:
+    print("La letra aparece una sola vez.")
+else:
+    print("La letra aparece varias veces.")
